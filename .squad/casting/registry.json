@@ -1,0 +1,23 @@
+{
+  "schema": "squad-agent-provenance/v1",
+  "schema_version": 1,
+  "revision": 1,
+  "generated_at": "1970-01-01T00:00:00.000Z",
+  "agents": {
+    "backend": {
+      "persistent_name": "Backend",
+      "universe": "descriptive",
+      "created_at": "2026-12-20T13:34:29.888+01:00",
+      "legacy_named": false,
+      "status": "active"
+    },
+    "tester": {
+      "persistent_name": "Tester",
+      "universe": "descriptive",
+      "created_at": "2026-12-20T13:34:29.888+01:00",
+      "legacy_named": false,
+      "status": "active"
+    }
+  },
+  "transaction_id": "4623b155-adc3-419a-a316-8ad69810be4c"
+}
