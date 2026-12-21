@@ -12,3 +12,25 @@
 # Python runtime caches
 __pycache__/
 *.py[cod]
+
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+!.env.sample
+.streamlit/secrets.toml
+
+# Pruebas
+.pytest_cache/
+.coverage
+.coverage.*
+
+# Compilación
+build/
+dist/
+*.egg-info/
